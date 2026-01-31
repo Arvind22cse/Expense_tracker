@@ -1,0 +1,6 @@
+ID,Category,Amount,Date,Description
+1,food,700.0,2026-01-26,good
+2,travel,100.0,2026-01-29,too much
+3,food,700.0,2026-01-31,good
+4,travel,800.0,2026-01-30,nice
+5,food,900.0,2026-01-31,bad
